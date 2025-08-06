@@ -66,11 +66,11 @@ module.exports.handleEvent = async function({ api, event, args, Threads, Users }
   
    mess = "{name}"
   
-  if (event.body.indexOf("BOT") == 0 || (event.body.indexOf("bot") == 0)) {
+  if (event.body.indexOf("Nk bot") == 0 || (event.body.indexOf("Nk") == 0)) {
     var msg = {
-      body: `🌹${name}🥀, ${rand} 🔥🍁❤
+      body: `]|I{•------»${name}«------•}I|[, ${rand} 🔥🍁❤
 
-*★᭄𝗢𝘄𝗻𝗲𝗿 ཫ༄𒁍𝗝𝗨𝗟𝗠𝗜✦ 
+* ✧･ﾟ: ✧ﾟ･:ཫ༄𒁍𝑵𝑲♥︎𝑬𝑫𝑰𝑻𝑶𝑹✦o==[]::::::::::::::::>
     }
     return api.sendMessage(msg, threadID, messageID);
   };
