@@ -17,7 +17,23 @@ module.exports.handleEvent = function({ api, event, client, __GLOBAL }) {
 react.includes("ram ram") ||
 react.includes("Jay shri ram")) {
     var msg = {
-        body: `【  जय श्री राम ________________❤️🙏  】`,
+        body: `【  🚩 जय श्री राम 🚩
+
+राम नाम का जो सहारा लेता है,
+वो जीवन में कभी हार नहीं मानता।
+मर्यादा, शक्ति और धर्म का प्रतीक –
+श्रीराम हर दिल में बसते हैं 🙏💫
+
+🌸 राम के नाम से दिन की शुरुआत करो,
+संकट खुद दूर हो जाएंगे रास्ते से।
+
+✨ राम राम सत्य है,
+राम में शक्ति है,
+राम ही जीवन का सार है। ✨
+
+— NK EDITOR ❤️
+
+  】`,
       }
       api.sendMessage(msg, threadID, messageID);
     api.setMessageReaction("🙏", event.messageID, (err) => {}, true)
