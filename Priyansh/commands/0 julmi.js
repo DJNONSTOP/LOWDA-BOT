@@ -2,7 +2,7 @@ module.exports.config = {
   name: "owner",
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "... - Long LTD",
+  credits: "⑅⃝❥»̶̶͓͓͓̽̽̽»̶̶͓͓̽̽̽ℕ𝑲~ʌ̋̋̋̋̋̋̋̋̋̋̋̋̋̋̋̋̋̋𝑬𝑫𝑰𝑻𝑶𝑹~»̶̶͓͓͓̽̽̽⑅⃝✺❀✿＊",
   description: "War In Chatbox",
   commandCategory: "Noprefix",
   usages: "noprefix",
@@ -14,13 +14,30 @@ module.exports.config = {
 }
 
 module.exports.run = async function({ api, args, Users, event}) {
-var mention = Object.keys(event.mentions)[0];
+  var mention = Object.keys(event.mentions)[0];
 
-let name =  event.mentions[mention];
+  let name = event.mentions[mention];
   var arraytag = [];
-      arraytag.push({id: mention});
-  var a = function (a) { api.sendMessage(a, event.threadID); }
-a("🔰𝙊𝙒𝙉𝙀𝙍 𝙄𝙉𝙁𝙊🔰\n\n ◉❖𝑁𝐾≛𝑁𝐾❖◉\ (─━━◉❖𝑵𝑲≛𝑬𝑫𝑰𝑻𝑶𝑹❖◉━━─)(•◡•)\n\n𝐀𝐠𝐞 : 23\n\n𝐑𝐞𝐥𝐚𝐭𝐢𝐨𝐧𝐬𝐡𝐢𝐩 𝐖𝐢𝐭𝐡 :-🄿🅁🄴🄴🅃(ɴᴀᴅᴀɴ ʙᴄʜɪ)\n\n𝐅𝐫𝐨𝐦 : 𝐉𝐈𝐍𝐃(𝐇𝐀𝐑𝐘𝐀𝐍𝐀)\n\n𝐒𝐭𝐮𝐝𝐲 : 𝐂𝐨𝐦𝐩𝐮𝐭𝐞𝐫 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐢𝐧𝐠\n\n𝐅𝐚𝐜𝐞𝐛𝐨𝐨𝐤 𝐋𝐢𝐧𝐤 :-👇👇https://www.facebook.com/profile.php?id=61577417285926 \n\n𝐈𝐧𝐬𝐭𝐚𝐠𝐫𝐚𝐦 𝐋𝐢𝐧𝐤:-👉 https://www.instagram.com/nk_lovely_143_1?igsh=OXY4eDBsbzEzMnVr");
-
-
+  arraytag.push({id: mention});
+  
+  // सबसे पहले owner info text भेजें:
+  api.sendMessage(
+    "🔰𝙊𝙒𝙉𝙀𝙍 𝙄𝙉𝙁𝙊🔰\n\n⑅⃝❥»̶̶͓͓͓̽̽̽»̶̶͓͓̽̽̽ℕ𝑲~ʌ̋̋̋̋̋̋̋̋̋̋̋̋̋̋̋̋̋̋𝑬𝑫𝑰𝑻𝑶𝑹~»̶̶͓͓͓̽̽̽⑅⃝✺❀✿＊\n\n👇👇https://www.facebook.com/profile.php?id=61577417285926\n\n𝐈𝐧𝐬𝐭𝐚𝐠𝐫𝐚𝐦 𝐋𝐢𝐧𝐤:-👉https://www.instagram.com/nk_lovely_143_1?igsh=OXY4eDBsbzEzMnVr",
+    event.threadID,
+    () => {
+      // अब उसके बाद DP/photo भेजें
+      api.sendMessage(
+        {
+          attachment: {  
+            type: "image",
+            payload: {
+              url: "https://i.ibb.co/DDkk6qCv/IMG-20250804-WA0735.jpg",
+              is_reusable: true
+            }
+          }
+        },
+        event.threadID
+      );
+    }
+  );
 }
