@@ -351,10 +351,6 @@ if ((event.body.toLowerCase() == "I love you") || (event.body.toLowerCase() == "
      return api.sendMessage("🕊️🍎...Aɭɛ Ɱɛɹɛ Ɓɑɓɣ Ƙɛʂɛ Ɦɵ ɑɑp😚🍒", threadID);
    };
 
-if ((event.body.toLower() =="@Dhoke Baaz") || (event.body.tolowerCose() =="NK")) {  
- return api.sendMessage("boss abhi busy hai kam me mujhe bolo kya kam hai mere boss se", threadID);
-};                        
-  
   mess = "{name}"
   
 
