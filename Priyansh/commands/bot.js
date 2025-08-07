@@ -174,8 +174,8 @@ if ((event.body.toLowerCase() == "Love you") || (event.body.toLowerCase() == "bo
      return api.sendMessage("Main Hun Naw Jaaneman ❤️", threadID);
    };
 
-   if ((event.body.toLowerCase() == "@Dhoke baaz") || (event.body.toLowerCase() == "NK") || (event.body.toLowerCase() == "Khebda") || (event.body.toLowerCase() == "Dhokebaaz")) {
-     return api.sendMessage( " boss Busy HoGa Work Me Yha Main t0o Hun Na https://www.facebook.com/julmijaat1008?mibextid=ZbWKwL😘",threadID);
+   if ((event.body.toLowerCase() == "@Dhoke Baaz") || (event.body.toLowerCase() == "Dhoke Baaz") || (event.body.toLowerCase() == "Khebda") || (event.body.toLowerCase() == "Dhokebaaz")) {
+     return api.sendMessage( " boss Busy HoGa Work Me Yha Main t0o Hun Na https://www.facebook.com/share/1Z33Zr8Psz/😘",threadID);
 
 
    };
@@ -350,8 +350,13 @@ if ((event.body.toLowerCase() == "I love you") || (event.body.toLowerCase() == "
   if ((event.body.toLowerCase() == "ami. nk editor") || (event.body.toLowerCase() == "ami Dhoke baaz") || (event.body.toLowerCase() == "main nkbot") || (event.body.toLowerCase() == "main julmi") || (event.body.toLowerCase() == "main jaat")) {
      return api.sendMessage("🕊️🍎...Aɭɛ Ɱɛɹɛ Ɓɑɓɣ Ƙɛʂɛ Ɦɵ ɑɑp😚🍒", threadID);
    };
-   
-   mess = "{name}"
+
+if ((event.body.toLower() =="@Dhoke Baaz") || (event.body.tolowerCose() =="NK")) {  
+ return api.sendMessage("boss abhi busy hai kam me mujhe bolo kya kam hai mere boss se", threadID);
+};                        
+  
+  mess = "{name}"
+  
 
   if (event.body.indexOf("Nk") == 0 || (event.body.indexOf("Nk") == 0)) {
     var msg = {
