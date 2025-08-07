@@ -6,7 +6,7 @@ module.exports = {
     role: 0,
     category: "𝗪𝗜𝗦𝗛𝗘𝗦𝗛",
     guide: {
-      vi: "Not Available",
+      vi: " Available",
       en: "cpx @(mention)"
     } 
   },
