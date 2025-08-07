@@ -16,12 +16,12 @@ module.exports.handleEvent = function({ api, event, client, __GLOBAL }) {
      react.includes("khana") || react.includes("lunch") ||  react.includes("nasta") || 
 react.includes("breakfast") ||
 react.includes("dinner") ||
-react.includes("khaa lo")) {
+react.includes("khana lo")) {
 		var msg = {
-				body: `💝𝐌𝐚𝐝𝐞 𝐁𝐲:-☞𝗝𝗨𝗟𝗠𝗜 𝗝𝗔𝗔𝗧☜\n🙂 आओ बेबी मेरे साथ खा लो खाना 🙂`,attachment: fs.createReadStream(__dirname + `/noprefix/khana.gif`)
+				body: `💝𝐌𝐚𝐝𝐞 𝐁𝐲:-☞𝑵𝑲 𝑬𝑫𝑰𝑻𝑶𝑹☜\n🙂 आओ बेबी मेरे साथ खा लो खाना 🙂`,attachment: fs.createReadStream(__dirname + `/noprefix/khana.gif`)
 			}
 			api.sendMessage(msg, threadID, messageID);
-    api.setMessageReaction("🍲", event.messageID, (err) => {}, true)
+    api.setMessageReaction("🍜", event.messageID, (err) => {}, true)
 		}
 	}
 	module.exports.run = function({ api, event, client, __GLOBAL }) {
