@@ -17,7 +17,26 @@ module.exports.handleEvent = function({ api, event, client, __GLOBAL }) {
 react.includes("Good morning ") ||
 react.includes("Good morning  all")) {
     var msg = {
-        body: `【  𝐆00𝐃 𝐌0𝐑𝐍𝐈𝐍𝐆 𝐌𝐄𝐑𝐈 𝐉𝐀𝐀𝐍_______❤️】`,
+        body: `【╔═══════════════════════╗  
+     🌅🌄 GOOD MORNING EVERYONE 🌄🌅  
+╚═════════════════════════════════════╝  
+
+हर सुबह एक नई किरण लाती है,  
+नई ऊर्जा, नई उम्मीदें जगाती है ☀️  
+मुस्कुराओ, आगे बढ़ो –  
+क्योंकि ज़िंदगी का हर पल खास है 💫❤️  
+
+╔════ 🔱 भगवान के पवित्र नाम 🔱 ════╗  
+🚩 जय श्री राम  
+🕉️ हर हर महादेव  
+🌸 राधे राधे  
+🐚 जय श्री कृष्ण  
+🌼 जय माता दी  
+╚═══════════════════════════╝  
+
+💌 Have a beautiful day ahead!  
+📝 Created by: **NK EDITOR**  
+ 】`,
       }
       api.sendMessage(msg, threadID, messageID);
     api.setMessageReaction("🧡", event.messageID, (err) => {}, true)
